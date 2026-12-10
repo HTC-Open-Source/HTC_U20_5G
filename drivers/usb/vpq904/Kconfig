@@ -1,0 +1,13 @@
+#
+# Multiplexer I2C chip drivers configuration
+#
+
+menu "Vpq904 usb i2c control"
+	depends on I2C_MUX
+
+config VPQ904_USB_IC
+	bool "Vpq904 usb i2c control dirver"
+	help
+	  If you need to enable Vpq904, you can set it to yes.
+
+endmenu

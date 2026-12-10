@@ -1,0 +1,6 @@
+config WT_FEATURE_CP
+    bool "Chipone Finger Print Driver"
+    default n
+    help
+        Say Y here if  Chipone Finger Print Supported
+        If unsure, say N.

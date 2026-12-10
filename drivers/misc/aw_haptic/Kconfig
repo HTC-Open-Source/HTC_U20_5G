@@ -1,0 +1,7 @@
+config WT_FEATURE_AW8624_VIB
+	tristate "Freescale AW8695 Touchkey"
+	depends on I2C
+	default n
+	help
+	  Say Y here if you have Freescale AW8695 touchkey controller
+	  chip in your system.

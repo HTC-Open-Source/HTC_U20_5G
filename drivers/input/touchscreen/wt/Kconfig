@@ -1,0 +1,6 @@
+#
+#S87250AA1 WT Touchscreen driver configuration
+#
+
+source "drivers/input/touchscreen/wt/FT8756_V3.1/Kconfig"
+

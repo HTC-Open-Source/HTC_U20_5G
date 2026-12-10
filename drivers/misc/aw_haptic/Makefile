@@ -1,0 +1,1 @@
+obj-$(CONFIG_WT_FEATURE_AW8624_VIB) 	+= aw8624.o

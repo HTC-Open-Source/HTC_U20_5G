@@ -1,0 +1,6 @@
+#
+# S87250AA1 WT Fingerprint driver configuration
+#
+
+source "drivers/input/fingerprint/chipone/Kconfig"
+
